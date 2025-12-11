@@ -1,0 +1,5 @@
+{
+  "name": "Click Mini Marketplace",
+  "description": "A responsive mini marketplace application featuring product catalog fetching, a functional shopping cart with persistence, and a mobile-first design.",
+  "requestFramePermissions": []
+}
